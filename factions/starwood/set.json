@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "starwood",
+  "name": "Starwood",
+  "lore": "Elven scouts guard a city woven through the forest canopy.",
+  "author": "Hextlers",
+  "source": "Original vector drawings for Hextlers, created with Codex.",
+  "license": "AGPL-3.0-only",
+  "art": {
+    "crest": [
+      [
+        "ink",
+        "M8 15L32 7L56 15L52 43L32 60L12 43Z"
+      ],
+      [
+        "accent",
+        "M12 18L32 11L52 18L47 41L32 54L17 41Z"
+      ],
+      [
+        "gold",
+        "M32 2L48 18L47 31L32 51L18 34L15 21Z"
+      ],
+      [
+        "pine",
+        "M32 20L39 30L32 39L25 30Z"
+      ]
+    ],
+    "settlement": [
+      [
+        "ink",
+        "M2 54L32 49L62 54L46 61L17 61Z"
+      ],
+      [
+        "pine",
+        "M22 27L42 27L37 42L44 54L19 54L27 42Z"
+      ],
+      [
+        "accent",
+        "M11 35L20 24L26 26L32 13L40 27L46 24L53 35L33 32Z"
+      ],
+      [
+        "ink",
+        "M27 54L27 43L32 39L37 43L37 54Z"
+      ],
+      [
+        "snow",
+        "M30 34L34 34L34 37L30 37Z"
+      ]
+    ],
+    "city": [
+      [
+        "ink",
+        "M2 54L32 49L62 54L46 61L17 61Z"
+      ],
+      [
+        "pine",
+        "M19 20L45 20L38 40L48 55L16 55L26 40Z"
+      ],
+      [
+        "accent",
+        "M5 31L17 17L24 19L32 2L42 20L50 17L59 31L33 27Z"
+      ],
+      [
+        "ink",
+        "M26 55L26 41L32 36L38 41L38 55Z"
+      ],
+      [
+        "snow",
+        "M29 29L35 29L35 33L29 33Z"
+      ],
+      [
+        "pine",
+        "M11 36L25 36L21 47L27 56L9 56L15 47Z"
+      ],
+      [
+        "gold",
+        "M3 42L10 35L13 36L18 26L24 36L28 35L33 42L18 40Z"
+      ],
+      [
+        "ink",
+        "M15 56L15 48L18 45L21 48L21 56Z"
+      ],
+      [
+        "snow",
+        "M16 41L20 41L20 43L16 43Z"
+      ],
+      [
+        "pine",
+        "M39 36L53 36L49 47L55 56L37 56L43 47Z"
+      ],
+      [
+        "gold",
+        "M31 42L38 35L41 36L46 26L52 36L56 35L61 42L46 40Z"
+      ],
+      [
+        "ink",
+        "M43 56L43 48L46 45L49 48L49 56Z"
+      ],
+      [
+        "snow",
+        "M44 41L48 41L48 43L44 43Z"
+      ]
+    ],
+    "knight": [
+      [
+        "accent",
+        "M4 57L9 44L25 38L39 38L55 44L60 57L32 61Z"
+      ],
+      [
+        "pine",
+        "M14 24L21 15L43 15L50 24L48 42L32 53L16 42Z"
+      ],
+      [
+        "gold",
+        "M32 3L44 22L57 11L52 31L41 36L32 23L23 36L12 31L7 11L20 22Z"
+      ],
+      [
+        "ink",
+        "M16 29L32 33L48 29L44 38L32 41L20 38Z"
+      ],
+      [
+        "gold",
+        "M19 32L28 34L27 37L21 36Z"
+      ],
+      [
+        "gold",
+        "M45 32L36 34L37 37L43 36Z"
+      ],
+      [
+        "gold",
+        "M32 11L37 24L32 35L27 24Z"
+      ]
+    ]
+  }
+}

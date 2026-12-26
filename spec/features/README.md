@@ -10,7 +10,7 @@ Feature specifications for this project.
 
 | Feature | Status | Description |
 |---------|--------|-------------|
-| [Community faction sets](factions/README.md) | In Review | Publish original faction art as reviewed, declarative files. |
+| [Community faction sets](factions/README.md) | Implementing | Publish original faction art as reviewed, declarative files. |
 
 ## Open Questions
 

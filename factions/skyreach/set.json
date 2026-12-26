@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "id": "skyreach",
+  "name": "Skyreach",
+  "lore": "Birdfolk patrol the wind bridges between cliff spires.",
+  "author": "Hextlers",
+  "source": "Original vector drawings for Hextlers, created with Codex.",
+  "license": "AGPL-3.0-only",
+  "art": {
+    "crest": [
+      [
+        "ink",
+        "M8 15L32 7L56 15L52 43L32 60L12 43Z"
+      ],
+      [
+        "accent",
+        "M12 18L32 11L52 18L47 41L32 54L17 41Z"
+      ],
+      [
+        "gold",
+        "M3 9L23 14L32 28L41 14L61 9L51 30L32 48L13 30Z"
+      ],
+      [
+        "snow",
+        "M32 20L39 30L32 39L25 30Z"
+      ]
+    ],
+    "settlement": [
+      [
+        "ink",
+        "M2 54L32 49L62 54L46 61L17 61Z"
+      ],
+      [
+        "gold",
+        "M20 30L44 30L37 54L27 54Z"
+      ],
+      [
+        "accent",
+        "M10 26L25 27L32 13L39 27L54 26L44 36L32 31L19 36Z"
+      ],
+      [
+        "ink",
+        "M27 54L27 43L32 39L37 43L37 54Z"
+      ],
+      [
+        "gold",
+        "M30 34L34 34L34 37L30 37Z"
+      ],
+      [
+        "gold",
+        "M22 38L11 32L16 45L21 46Z"
+      ]
+    ],
+    "city": [
+      [
+        "ink",
+        "M2 54L32 49L62 54L46 61L17 61Z"
+      ],
+      [
+        "gold",
+        "M17 24L47 24L39 55L25 55Z"
+      ],
+      [
+        "accent",
+        "M4 19L23 21L32 3L41 21L60 19L48 32L32 25L16 32Z"
+      ],
+      [
+        "ink",
+        "M26 55L26 41L32 36L38 41L38 55Z"
+      ],
+      [
+        "gold",
+        "M29 29L35 29L35 33L29 33Z"
+      ],
+      [
+        "gold",
+        "M19 34L5 27L11 44L18 45Z"
+      ],
+      [
+        "gold",
+        "M10 38L26 38L22 56L14 56Z"
+      ],
+      [
+        "gold",
+        "M2 36L13 37L18 27L23 37L34 36L27 43L18 39L9 43Z"
+      ],
+      [
+        "ink",
+        "M15 56L15 48L18 45L21 48L21 56Z"
+      ],
+      [
+        "gold",
+        "M16 41L20 41L20 43L16 43Z"
+      ],
+      [
+        "gold",
+        "M11 44L3 40L6 50L10 50Z"
+      ],
+      [
+        "gold",
+        "M38 38L54 38L50 56L42 56Z"
+      ],
+      [
+        "gold",
+        "M30 36L41 37L46 27L51 37L62 36L55 43L46 39L37 43Z"
+      ],
+      [
+        "ink",
+        "M43 56L43 48L46 45L49 48L49 56Z"
+      ],
+      [
+        "gold",
+        "M44 41L48 41L48 43L44 43Z"
+      ],
+      [
+        "gold",
+        "M39 44L31 40L34 50L38 50Z"
+      ]
+    ],
+    "knight": [
+      [
+        "accent",
+        "M4 57L9 44L25 38L39 38L55 44L60 57L32 61Z"
+      ],
+      [
+        "snow",
+        "M14 24L21 15L43 15L50 24L48 42L32 53L16 42Z"
+      ],
+      [
+        "rust",
+        "M4 6L22 14L32 25L42 14L60 6L54 23L42 29L32 40L22 29L10 23Z"
+      ],
+      [
+        "ink",
+        "M16 29L32 33L48 29L44 38L32 41L20 38Z"
+      ],
+      [
+        "gold",
+        "M19 32L28 34L27 37L21 36Z"
+      ],
+      [
+        "gold",
+        "M45 32L36 34L37 37L43 36Z"
+      ],
+      [
+        "gold",
+        "M24 38L32 33L40 38L32 55Z"
+      ]
+    ]
+  }
+}
